@@ -1,5 +1,6 @@
 - Run Zabbix server from docker image
 - Enter server container interactively in bash
+```
 docker exec -it zabbix_lab_zabbix-server_1 bash
 apt-get update
 apt-get install libwww-perl libjson-xs-perl -y
@@ -10,3 +11,4 @@ cd zabbix-notify
 perl Makefile.PL INSTALLSITESCRIPT=/usr/lib/zabbix/alertscripts
 make test
 make install
+```
